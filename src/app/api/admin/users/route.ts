@@ -3,6 +3,7 @@ import dbConnect from '@/lib/db';
 import User from '@/models/User';
 import MealRequest from '@/models/MealRequest';
 import HistoryLog from '@/models/HistoryLog';
+import MonthlySummary from '@/models/MonthlySummary';
 import bcrypt from 'bcryptjs';
 
 export async function GET(request: Request) {

@@ -1,16 +1,15 @@
 import React from 'react';
 
-interface LogoProps {
-  className?: string;
-}
+interface LogoProps extends React.SVGProps<SVGSVGElement> {}
 
-export default function Logo({ className = '' }: LogoProps) {
+export default function Logo({ className = '', ...props }: LogoProps) {
   return (
     <svg
       className={className}
       viewBox="0 0 120 120"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
+      {...props}
     >
       <style>{`
         .chopsticks-container {

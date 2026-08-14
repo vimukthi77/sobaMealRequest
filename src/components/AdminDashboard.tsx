@@ -674,7 +674,7 @@ export default function AdminDashboard({ user, onLogout }: AdminDashboardProps) 
                         const res = await fetch(`/api/admin/allocation?month=${e.target.value}`);
                         const data = await res.json();
                         if (res.ok) {
-                          setBudgelAllocation(data.allocatedAmount || 0);
+                          setBudgetAllocation(data.allocatedAmount || 0);
                           setFinalizedMonth(data.finalized || false);
                         }
                       } catch (err) {}

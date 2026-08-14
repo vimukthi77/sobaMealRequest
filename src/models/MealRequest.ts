@@ -28,7 +28,7 @@ MealRequestSchema.pre<IMealRequest>('save', function () {
 });
 
 // Also support pre-findOneAndUpdate to calculate points if someone updates using findOneAndUpdate
-MealRequestSchema.pre('findOneAndUpdate', function (next) {
+MealRequestSchema.pre('findOneAndUpdate', function (next: any) {
   const update = this.getUpdate() as any;
   if (update) {
     // If setting fields directly
