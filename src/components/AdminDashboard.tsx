@@ -1602,7 +1602,7 @@ export default function AdminDashboard({ user, onLogout }: AdminDashboardProps) 
           title="Dashboard"
         >
           <BarChart2 size={22} />
-          <span>Dashboard</span>
+          <span>Stats</span>
         </button>
         <button 
           className={`nav-item ${activeTab === 'users' ? 'active' : ''}`} 

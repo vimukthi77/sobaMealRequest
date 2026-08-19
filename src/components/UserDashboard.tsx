@@ -733,7 +733,7 @@ export default function UserDashboard({ user, onLogout }: UserDashboardProps) {
           onClick={() => setActiveTab('history')}
         >
           <History size={20} />
-          <span>Request Details</span>
+          <span>History</span>
         </button>
 
         <button 
